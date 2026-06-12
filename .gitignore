@@ -1,0 +1,13 @@
+# Python environment
+.venv/
+__pycache__/
+*.pyc
+
+# Local Claude Code config — includes the GitHub auth token, never commit
+.claude/
+
+# OS noise
+.DS_Store
+
+# Dashboard per-person graph render cache (regenerated on click)
+output/person_graphs/

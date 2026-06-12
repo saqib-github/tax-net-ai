@@ -1,0 +1,53 @@
+{
+  "entity_resolution": {
+    "exact_cnic_join": {
+      "true_positives": 452,
+      "predicted": 452,
+      "actual": 452,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "decoys_in_subset": 6
+    },
+    "fuzzy_missing_cnic": {
+      "true_positives": 48,
+      "predicted": 48,
+      "actual": 48,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "decoys_in_subset": 19
+    },
+    "overall_wapda": {
+      "true_positives": 500,
+      "predicted": 500,
+      "actual": 500,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "decoys_in_subset": 25
+    }
+  },
+  "detection": {
+    "n_evaluated": 500,
+    "n_true_non_compliant": 150,
+    "deviation_score_medium_plus": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "flagged": 150
+    },
+    "deviation_score_high_only": {
+      "precision": 1.0,
+      "recall": 0.8933,
+      "f1": 0.9437,
+      "flagged": 134
+    },
+    "gnn_predicted_anomaly": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "flagged": 150
+    }
+  }
+}

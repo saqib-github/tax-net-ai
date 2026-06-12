@@ -1,0 +1,501 @@
+record_id,cnic,name,address,city,declared_annual_income,tax_filed,tax_paid
+FBR-0000,06925-2718442-1,S. Sheikh,"H.No 903, St 20, Satellite Town",Quetta,1300276,True,208107
+FBR-0001,03885-7189034-1,I. Gondal,"H.No 988, St 20, Model Town",Karachi,159814,False,0
+FBR-0002,06773-3946849-1,S. Zafar,"H.No 141, St 45, Garden Town",Lahore,1842992,True,180805
+FBR-0003,05773-5487028-1,N. Khan,"H.No 720, St 49, Bahria Town",Islamabad,231474,False,0
+FBR-0004,04985-9633492-1,Z. Kasuri,"H.No 56, St 13, F-7 Markaz",Faisalabad,249546,False,0
+FBR-0005,04625-1821255-2,S. Shah,"H.No 32, St 26, Model Town",Peshawar,959145,True,136156
+FBR-0006,05742-2293020-2,F. Gondal,"H.No 369, St 4, Hayatabad Phase 1",Faisalabad,459999,True,30621
+FBR-0007,06534-5195951-2,S. Ansari,"H.No 394, St 55, Johar Town",Peshawar,424307,False,0
+FBR-0008,05677-1454696-1,A. Abbasi,"H.No 888, St 30, Model Town",Multan,172951,True,531
+FBR-0009,02577-6069153-2,I. Siddiqui,"H.No 524, St 43, Gulberg",Karachi,375036,True,24774
+FBR-0010,06670-4684531-2,Z. Alvi,"H.No 842, St 3, Johar Town",Lahore,250462,False,0
+FBR-0011,02529-8669093-1,Z. Malik,"H.No 612, St 35, Clifton Block 2",Karachi,481552,False,0
+FBR-0012,02689-7516648-2,T. Kasuri,"H.No 243, St 38, Model Town",Islamabad,200144,True,17690
+FBR-0013,05477-8939993-2,S. Zafar,"H.No 564, St 22, Garden Town",Multan,342075,False,0
+FBR-0014,05256-5655136-1,R. Niazi,"H.No 524, St 59, DHA Phase 5",Peshawar,622903,True,117202
+FBR-0015,01617-3239990-2,B. Bhatti,"H.No 582, St 4, Cantt",Karachi,844302,False,0
+FBR-0016,03463-5898671-2,H. Khan,"H.No 919, St 11, Gulberg",Karachi,608770,True,63396
+FBR-0017,05162-6261415-1,S. Tarar,"H.No 489, St 33, Cantt",Lahore,368079,True,2901
+FBR-0018,02411-1113537-2,I. Butt,"H.No 390, St 52, Cantt",Quetta,614442,True,79479
+FBR-0019,07929-9258194-2,A. Mirza,"H.No 39, St 6, Clifton Block 2",Islamabad,479769,False,0
+FBR-0020,02663-7352484-2,T. Lodhi,"H.No 471, St 29, DHA Phase 5",Rawalpindi,392955,True,25614
+FBR-0021,01977-9362706-2,A. Gillani,"H.No 510, St 48, DHA Phase 5",Quetta,1117241,True,88226
+FBR-0022,06490-9799030-2,N. Alvi,"H.No 153, St 20, F-7 Markaz",Multan,470081,True,90314
+FBR-0023,04100-8177281-1,F. Gillani,"H.No 310, St 11, Wapda Town",Islamabad,419984,True,68002
+FBR-0024,05763-6724909-1,A. Sheikh,"H.No 109, St 28, Clifton Block 2",Multan,484823,False,0
+FBR-0025,02423-4025884-1,A. Gillani,"H.No 647, St 12, Satellite Town",Faisalabad,446621,True,50942
+FBR-0026,04320-8667959-1,Z. Afridi,"H.No 776, St 27, DHA Phase 5",Quetta,337203,True,44677
+FBR-0027,02642-7156398-2,U. Bhatti,"H.No 286, St 16, Wapda Town",Quetta,931535,True,121178
+FBR-0028,02699-8312936-2,M. Siddiqui,"H.No 357, St 27, Clifton Block 2",Karachi,464528,False,0
+FBR-0029,01918-4136665-2,U. Bhatti,"H.No 469, St 8, Johar Town",Quetta,805893,True,160146
+FBR-0030,05306-7004931-2,F. Baloch,"H.No 41, St 36, Model Town",Peshawar,340022,True,55977
+FBR-0031,03965-8681625-1,Z. Shah,"H.No 605, St 6, Cantt",Peshawar,232381,True,32826
+FBR-0032,02237-6041225-2,H. Afridi,"H.No 747, St 27, Bahria Town",Quetta,557243,True,91864
+FBR-0033,01158-7186390-2,I. Gillani,"H.No 885, St 55, Wapda Town",Karachi,581535,True,112961
+FBR-0034,02833-8038374-1,A. Niazi,"H.No 285, St 52, Cantt",Faisalabad,384618,True,0
+FBR-0035,05539-7523581-1,J. Gillani,"H.No 286, St 49, Johar Town",Rawalpindi,274096,False,0
+FBR-0036,05324-1334336-2,T. Baig,"H.No 940, St 40, Satellite Town",Lahore,604715,False,0
+FBR-0037,07951-8072684-2,S. Siddiqui,"H.No 20, St 48, Clifton Block 2",Karachi,307461,True,879
+FBR-0038,02969-8351320-1,F. Khan,"H.No 242, St 50, DHA Phase 5",Islamabad,6701457,True,1161302
+FBR-0039,02336-7426265-1,B. Chaudhry,"H.No 425, St 27, DHA Phase 5",Rawalpindi,294681,True,2094
+FBR-0040,07300-5112546-1,N. Kasuri,"H.No 25, St 15, F-7 Markaz",Lahore,249971,False,0
+FBR-0041,05539-6123430-1,S. Afridi,"H.No 641, St 14, Johar Town",Karachi,169784,False,0
+FBR-0042,04215-7900204-2,K. Hashmi,"H.No 268, St 42, DHA Phase 5",Lahore,144058,True,26426
+FBR-0043,05391-8531761-1,S. Gillani,"H.No 989, St 52, Bahria Town",Rawalpindi,656322,True,62380
+FBR-0044,03367-4426900-2,A. Lodhi,"H.No 406, St 9, Bahria Town",Rawalpindi,449099,False,0
+FBR-0045,07570-3566765-2,A. Alvi,"H.No 535, St 42, Garden Town",Islamabad,263999,True,2963
+FBR-0046,06381-5108603-1,Z. Khan,"H.No 105, St 44, Garden Town",Islamabad,320232,True,708
+FBR-0047,03242-5137722-2,I. Chaudhry,"H.No 409, St 24, Cantt",Multan,405997,True,2824
+FBR-0048,05206-9324603-1,H. Alvi,"H.No 80, St 16, Garden Town",Quetta,259518,False,0
+FBR-0049,01980-6543670-1,H. Sheikh,"H.No 686, St 32, Bahria Town",Rawalpindi,486726,False,0
+FBR-0050,02344-3117636-2,A. Raza,"H.No 971, St 14, Cantt",Karachi,452138,False,0
+FBR-0051,02319-6733317-2,A. Ansari,"H.No 141, St 10, Johar Town",Rawalpindi,210318,False,0
+FBR-0052,06841-7667458-2,H. Afridi,"H.No 15, St 17, F-7 Markaz",Karachi,377700,False,0
+FBR-0053,02448-3977282-2,J. Leghari,"H.No 152, St 38, Gulberg",Lahore,745210,False,0
+FBR-0054,02661-9854536-2,O. Baloch,"H.No 244, St 20, Bahria Town",Karachi,181379,True,9380
+FBR-0055,07853-3846949-1,W. Leghari,"H.No 680, St 41, Hayatabad Phase 1",Peshawar,481451,False,0
+FBR-0056,07818-2919549-1,B. Butt,"H.No 910, St 15, Clifton Block 2",Multan,309794,False,0
+FBR-0057,06597-2161193-1,B. Sheikh,"H.No 487, St 36, Wapda Town",Islamabad,317413,False,0
+FBR-0058,04495-6688090-1,S. Tarar,"H.No 510, St 24, Garden Town",Faisalabad,148404,True,12335
+FBR-0059,07651-9111742-2,Z. Raza,"H.No 607, St 18, Garden Town",Multan,176486,False,0
+FBR-0060,05885-8937865-2,I. Rizvi,"H.No 100, St 49, DHA Phase 5",Faisalabad,1348462,False,0
+FBR-0061,03263-7801762-2,Z. Gillani,"H.No 939, St 19, Wapda Town",Karachi,44157,True,5068
+FBR-0062,05618-8017921-1,S. Abbasi,"H.No 917, St 52, Garden Town",Quetta,1927854,True,193605
+FBR-0063,02812-1983923-1,F. Butt,"H.No 934, St 38, F-7 Markaz",Karachi,482160,True,63752
+FBR-0064,02950-2453962-2,H. Afridi,"H.No 769, St 30, Johar Town",Faisalabad,287655,False,0
+FBR-0065,03145-1059486-2,B. Baloch,"H.No 269, St 11, Wapda Town",Islamabad,413099,False,0
+FBR-0066,06708-5742531-2,A. Niazi,"H.No 66, St 22, Clifton Block 2",Karachi,854368,True,104351
+FBR-0067,01775-4240180-2,H. Baig,"H.No 886, St 5, Bahria Town",Quetta,253865,False,0
+FBR-0068,05426-3726331-2,K. Rizvi,"H.No 345, St 33, Cantt",Peshawar,272938,True,38866
+FBR-0069,02208-3757754-2,S. Butt,"H.No 417, St 8, Satellite Town",Faisalabad,622483,True,37813
+FBR-0070,04435-1041491-1,A. Gillani,"H.No 681, St 45, Wapda Town",Faisalabad,810738,True,152921
+FBR-0071,05768-9304216-2,S. Niazi,"H.No 728, St 54, F-7 Markaz",Faisalabad,455396,True,51701
+FBR-0072,07984-1946973-1,R. Mirza,"H.No 836, St 59, Johar Town",Peshawar,267292,True,37175
+FBR-0073,04402-3557039-1,S. Tarar,"H.No 389, St 37, Johar Town",Quetta,326921,True,64778
+FBR-0074,03540-3283789-2,R. Gillani,"H.No 971, St 45, Cantt",Quetta,346518,False,0
+FBR-0075,07969-7528964-2,S. Bhatti,"H.No 144, St 51, Garden Town",Multan,383303,True,66206
+FBR-0076,05159-8757420-2,S. Gillani,"H.No 261, St 53, F-7 Markaz",Lahore,289341,True,47353
+FBR-0077,03488-6492066-1,A. Malik,"H.No 346, St 49, Satellite Town",Faisalabad,194991,False,0
+FBR-0078,06830-4730635-2,J. Rizvi,"H.No 308, St 55, Hayatabad Phase 1",Quetta,218648,False,0
+FBR-0079,01792-1069186-1,F. Mirza,"H.No 899, St 23, Garden Town",Rawalpindi,388012,False,0
+FBR-0080,01880-5673599-1,N. Shah,"H.No 998, St 50, Hayatabad Phase 1",Multan,537049,True,63108
+FBR-0081,02837-7818732-2,J. Sheikh,"H.No 488, St 42, Garden Town",Rawalpindi,161926,False,0
+FBR-0082,05785-9289690-1,Z. Baloch,"H.No 77, St 47, Hayatabad Phase 1",Karachi,549011,True,72449
+FBR-0083,03915-5608259-1,M. Alvi,"H.No 76, St 20, Hayatabad Phase 1",Quetta,419197,True,60136
+FBR-0084,06170-7864256-2,A. Baloch,"H.No 311, St 16, Wapda Town",Islamabad,703576,True,105704
+FBR-0085,03288-1861958-2,W. Gillani,"H.No 842, St 5, DHA Phase 5",Faisalabad,347450,False,0
+FBR-0086,06815-7575963-1,N. Ansari,"H.No 573, St 25, Bahria Town",Karachi,673686,True,50895
+FBR-0087,02846-1030163-2,A. Chaudhry,"H.No 617, St 21, Model Town",Lahore,506251,True,72239
+FBR-0088,05903-6443037-2,B. Raza,"H.No 424, St 25, Bahria Town",Lahore,678531,True,34774
+FBR-0089,05712-6379867-1,A. Rizvi,"H.No 677, St 34, Model Town",Peshawar,430992,True,76635
+FBR-0090,07179-7254683-1,H. Siddiqui,"H.No 229, St 52, Model Town",Lahore,285580,False,0
+FBR-0091,02310-1156104-2,W. Gondal,"H.No 104, St 43, Wapda Town",Multan,156775,True,13274
+FBR-0092,07932-3233823-1,K. Abbasi,"H.No 577, St 1, Hayatabad Phase 1",Karachi,379699,False,0
+FBR-0093,06187-2834914-1,R. Raza,"H.No 663, St 40, Model Town",Quetta,199758,False,0
+FBR-0094,01504-1582647-1,W. Ansari,"H.No 178, St 11, Clifton Block 2",Karachi,94178,True,11178
+FBR-0095,02924-1995859-2,O. Baloch,"H.No 552, St 11, Cantt",Peshawar,171002,True,14895
+FBR-0096,06648-4106298-1,H. Butt,"H.No 496, St 18, Garden Town",Rawalpindi,427566,False,0
+FBR-0097,06891-6059717-1,S. Butt,"H.No 546, St 28, Satellite Town",Lahore,406865,False,0
+FBR-0098,04439-4985919-1,S. Malik,"H.No 919, St 24, Bahria Town",Faisalabad,118348,True,12164
+FBR-0099,06996-5418934-1,I. Khan,"H.No 306, St 54, Wapda Town",Karachi,477801,False,0
+FBR-0100,04771-5302415-2,B. Shah,"H.No 848, St 35, Johar Town",Rawalpindi,616315,False,0
+FBR-0101,05364-6364506-1,A. Baloch,"H.No 570, St 26, F-7 Markaz",Karachi,630485,True,68140
+FBR-0102,05993-8099076-1,F. Siddiqui,"H.No 320, St 26, Garden Town",Rawalpindi,165448,True,1147
+FBR-0103,02832-8098909-2,F. Zafar,"H.No 613, St 31, Clifton Block 2",Karachi,223337,True,24327
+FBR-0104,04744-4094587-1,H. Leghari,"H.No 30, St 48, F-7 Markaz",Multan,409351,True,52441
+FBR-0105,07869-4940441-2,R. Sheikh,"H.No 151, St 2, Johar Town",Rawalpindi,471099,True,2811
+FBR-0106,07197-9861040-1,R. Bhatti,"H.No 923, St 56, Johar Town",Rawalpindi,267662,True,19515
+FBR-0107,07730-8015136-1,A. Abbasi,"H.No 957, St 37, Satellite Town",Islamabad,743318,False,0
+FBR-0108,02628-3926839-1,F. Tarar,"H.No 437, St 30, Hayatabad Phase 1",Quetta,226269,True,16016
+FBR-0109,04477-5398338-2,R. Butt,"H.No 692, St 15, DHA Phase 5",Quetta,433825,False,0
+FBR-0110,06479-4645180-2,Z. Malik,"H.No 876, St 24, Johar Town",Faisalabad,256068,True,1265
+FBR-0111,05839-5450404-2,S. Gondal,"H.No 99, St 4, Johar Town",Peshawar,862619,False,0
+FBR-0112,07601-9853588-2,F. Zafar,"H.No 402, St 38, Cantt",Multan,373596,False,0
+FBR-0113,04845-6692553-1,H. Malik,"H.No 195, St 35, Johar Town",Rawalpindi,494054,True,647
+FBR-0114,04104-1632925-1,B. Hashmi,"H.No 914, St 21, Gulberg",Quetta,373583,True,71836
+FBR-0115,07650-8944327-1,S. Qureshi,"H.No 879, St 46, Bahria Town",Rawalpindi,614427,True,111792
+FBR-0116,03673-5587856-2,H. Hashmi,"H.No 693, St 35, Cantt",Karachi,278750,True,50738
+FBR-0117,06441-8948107-2,I. Chaudhry,"H.No 915, St 33, Cantt",Islamabad,470221,True,54757
+FBR-0118,01972-6512415-2,S. Alvi,"H.No 736, St 57, Wapda Town",Quetta,483891,True,1121
+FBR-0119,02798-5186414-1,I. Shah,"H.No 906, St 56, Hayatabad Phase 1",Quetta,229669,True,437
+FBR-0120,01630-3567173-2,T. Baloch,"H.No 331, St 60, Model Town",Islamabad,1959548,True,387781
+FBR-0121,01616-3895058-1,R. Gondal,"H.No 449, St 29, Garden Town",Rawalpindi,434577,True,61646
+FBR-0122,05658-4018677-1,A. Mirza,"H.No 215, St 29, Garden Town",Faisalabad,458945,True,24742
+FBR-0123,05317-3595941-2,H. Bhatti,"H.No 359, St 55, DHA Phase 5",Rawalpindi,450712,True,31600
+FBR-0124,05568-5038756-1,B. Abbasi,"H.No 52, St 19, Gulberg",Quetta,524691,True,77357
+FBR-0125,07453-7689354-1,H. Tarar,"H.No 576, St 7, Hayatabad Phase 1",Quetta,184505,True,22339
+FBR-0126,01458-5306005-1,S. Gondal,"H.No 396, St 29, Gulberg",Lahore,423481,True,47128
+FBR-0127,07148-6568772-2,N. Afridi,"H.No 448, St 57, Satellite Town",Karachi,965588,False,0
+FBR-0128,01679-1822825-2,S. Siddiqui,"H.No 622, St 52, Johar Town",Peshawar,266682,True,830
+FBR-0129,04456-8988681-1,O. Lodhi,"H.No 714, St 29, Garden Town",Faisalabad,687897,True,130057
+FBR-0130,01620-2344047-1,F. Qureshi,"H.No 70, St 44, Cantt",Karachi,380311,True,2006
+FBR-0131,02976-7891662-1,A. Abbasi,"H.No 485, St 46, Garden Town",Quetta,320338,True,1010
+FBR-0132,06361-9971338-1,I. Abbasi,"H.No 111, St 42, Wapda Town",Lahore,341397,True,48201
+FBR-0133,04559-7333337-2,S. Shah,"H.No 988, St 43, Wapda Town",Karachi,164333,True,17932
+FBR-0134,01949-4475523-1,A. Mirza,"H.No 793, St 10, Satellite Town",Rawalpindi,449858,False,0
+FBR-0135,04725-2221854-2,I. Baig,"H.No 590, St 13, Wapda Town",Multan,425372,False,0
+FBR-0136,07242-8870361-2,W. Gondal,"H.No 20, St 17, DHA Phase 5",Lahore,509224,True,33811
+FBR-0137,04462-8106470-2,H. Zafar,"H.No 56, St 44, Garden Town",Faisalabad,389547,True,173
+FBR-0138,03999-6159230-1,A. Butt,"H.No 900, St 37, Johar Town",Lahore,278828,False,0
+FBR-0139,04640-7069742-1,B. Lodhi,"H.No 849, St 36, Gulberg",Karachi,171619,True,22937
+FBR-0140,07529-4700025-2,S. Afridi,"H.No 447, St 32, Bahria Town",Rawalpindi,420599,True,201
+FBR-0141,04381-1962308-1,N. Raza,"H.No 526, St 52, Satellite Town",Multan,563383,True,102907
+FBR-0142,01972-5874908-2,A. Afridi,"H.No 757, St 8, F-7 Markaz",Quetta,973279,True,72969
+FBR-0143,01260-5024269-1,F. Zafar,"H.No 3, St 27, Model Town",Karachi,304360,False,0
+FBR-0144,06304-5819172-2,W. Hashmi,"H.No 61, St 59, Wapda Town",Peshawar,784623,True,55971
+FBR-0145,05649-3514105-1,S. Mirza,"H.No 453, St 8, Hayatabad Phase 1",Quetta,1409210,True,223214
+FBR-0146,02840-8930103-1,O. Niazi,"H.No 195, St 7, F-7 Markaz",Faisalabad,209334,False,0
+FBR-0147,06410-9950276-1,Z. Chaudhry,"H.No 965, St 38, Cantt",Islamabad,691706,False,0
+FBR-0148,03696-1191859-2,Z. Rizvi,"H.No 242, St 4, Garden Town",Quetta,394063,True,21175
+FBR-0149,04964-2937918-2,A. Sheikh,"H.No 501, St 58, Clifton Block 2",Multan,211813,False,0
+FBR-0150,04649-3094235-2,I. Tarar,"H.No 301, St 54, Hayatabad Phase 1",Karachi,388384,False,0
+FBR-0151,06258-2255409-2,S. Afridi,"H.No 639, St 45, Satellite Town",Peshawar,319908,False,0
+FBR-0152,04327-4348276-2,I. Afridi,"H.No 841, St 51, Bahria Town",Quetta,235980,True,506
+FBR-0153,02256-7273233-1,S. Raza,"H.No 332, St 32, Cantt",Lahore,197810,False,0
+FBR-0154,01104-8584194-2,H. Alvi,"H.No 591, St 49, Model Town",Rawalpindi,254788,True,32758
+FBR-0155,06469-5200835-1,Z. Sheikh,"H.No 926, St 42, Wapda Town",Quetta,335017,True,42463
+FBR-0156,07263-8090293-2,A. Kasuri,"H.No 221, St 49, Model Town",Peshawar,233833,False,0
+FBR-0157,04887-7869154-1,W. Lodhi,"H.No 658, St 5, Satellite Town",Islamabad,291704,True,54501
+FBR-0158,02202-5158351-1,S. Baig,"H.No 836, St 51, Hayatabad Phase 1",Peshawar,658944,True,47782
+FBR-0159,05424-8425149-2,F. Niazi,"H.No 762, St 56, Model Town",Faisalabad,225815,False,0
+FBR-0160,02984-2171218-2,S. Tarar,"H.No 957, St 51, Satellite Town",Multan,176901,False,0
+FBR-0161,03281-7681351-2,J. Hashmi,"H.No 712, St 41, Garden Town",Peshawar,506204,True,59194
+FBR-0162,03550-8802377-2,M. Malik,"H.No 578, St 4, Bahria Town",Rawalpindi,905169,True,63122
+FBR-0163,04813-9164991-1,I. Ansari,"H.No 223, St 4, Bahria Town",Rawalpindi,256352,False,0
+FBR-0164,05584-1628569-1,N. Bhatti,"H.No 148, St 40, F-7 Markaz",Peshawar,168889,True,21051
+FBR-0165,06218-7992333-2,A. Malik,"H.No 561, St 17, DHA Phase 5",Multan,83874,False,0
+FBR-0166,04287-5673212-2,M. Chaudhry,"H.No 454, St 52, DHA Phase 5",Rawalpindi,408718,False,0
+FBR-0167,01489-5663623-2,H. Afridi,"H.No 380, St 23, Model Town",Quetta,458733,False,0
+FBR-0168,07977-7779646-2,S. Malik,"H.No 27, St 42, Garden Town",Islamabad,592290,True,83028
+FBR-0169,01763-3583206-2,Z. Gillani,"H.No 723, St 18, Hayatabad Phase 1",Peshawar,153446,False,0
+FBR-0170,01209-3607983-2,K. Siddiqui,"H.No 216, St 46, Cantt",Peshawar,436964,False,0
+FBR-0171,06643-4609330-2,A. Sheikh,"H.No 350, St 11, Clifton Block 2",Multan,601456,False,0
+FBR-0172,02176-9248484-2,N. Afridi,"H.No 994, St 18, Satellite Town",Rawalpindi,727377,True,74449
+FBR-0173,05136-2147909-1,N. Afridi,"H.No 765, St 6, Johar Town",Peshawar,226218,True,2732
+FBR-0174,06911-3551903-2,S. Abbasi,"H.No 515, St 38, Model Town",Lahore,453087,True,1222
+FBR-0175,02429-8979730-1,A. Alvi,"H.No 106, St 52, Clifton Block 2",Lahore,723264,True,47976
+FBR-0176,02188-8289425-1,S. Malik,"H.No 624, St 4, Cantt",Faisalabad,908077,True,84139
+FBR-0177,02786-9831414-1,R. Baloch,"H.No 371, St 2, Hayatabad Phase 1",Multan,238473,True,32394
+FBR-0178,01562-9453010-1,S. Bhatti,"H.No 803, St 59, Garden Town",Lahore,444742,False,0
+FBR-0179,05169-1231415-2,U. Khan,"H.No 945, St 4, Gulberg",Rawalpindi,242353,True,45979
+FBR-0180,04378-4919346-1,H. Rizvi,"H.No 799, St 50, Model Town",Rawalpindi,204897,True,21572
+FBR-0181,05688-5059048-1,A. Alvi,"H.No 2, St 40, F-7 Markaz",Peshawar,536386,True,61200
+FBR-0182,05324-1491630-2,A. Rizvi,"H.No 543, St 23, Clifton Block 2",Lahore,309969,True,21754
+FBR-0183,07215-1540516-2,J. Tarar,"H.No 212, St 5, Johar Town",Lahore,604607,True,78029
+FBR-0184,03528-7788043-2,N. Ansari,"H.No 726, St 37, Cantt",Lahore,291472,True,41333
+FBR-0185,07248-3180906-2,A. Siddiqui,"H.No 677, St 56, DHA Phase 5",Islamabad,207305,False,0
+FBR-0186,03760-2413458-1,K. Baig,"H.No 28, St 55, Garden Town",Peshawar,349407,True,22065
+FBR-0187,03784-7783308-1,A. Abbasi,"H.No 638, St 35, Model Town",Faisalabad,467077,True,2895
+FBR-0188,04680-1543335-1,A. Shah,"H.No 381, St 29, Satellite Town",Faisalabad,598685,True,58355
+FBR-0189,07272-2281433-1,H. Rizvi,"H.No 360, St 47, Satellite Town",Rawalpindi,355849,False,0
+FBR-0190,05311-8653898-2,S. Lodhi,"H.No 837, St 15, Gulberg",Quetta,212063,True,27134
+FBR-0191,04455-9774573-2,A. Qureshi,"H.No 130, St 48, Satellite Town",Islamabad,252443,True,19434
+FBR-0192,02291-5613428-2,A. Shah,"H.No 36, St 40, Model Town",Faisalabad,140839,True,27729
+FBR-0193,06980-6834610-1,R. Chaudhry,"H.No 403, St 34, Hayatabad Phase 1",Islamabad,849214,True,122133
+FBR-0194,04583-5089126-2,S. Baloch,"H.No 196, St 59, F-7 Markaz",Islamabad,211827,True,849
+FBR-0195,07453-3457461-2,S. Abbasi,"H.No 979, St 46, Bahria Town",Lahore,1537520,False,0
+FBR-0196,04758-1522621-1,F. Ansari,"H.No 437, St 44, F-7 Markaz",Faisalabad,325003,False,0
+FBR-0197,01671-7982241-1,B. Baig,"H.No 931, St 29, Clifton Block 2",Multan,484235,False,0
+FBR-0198,06868-8095702-1,N. Afridi,"H.No 320, St 23, Cantt",Peshawar,268837,True,23701
+FBR-0199,04215-5044680-2,S. Hashmi,"H.No 911, St 1, Hayatabad Phase 1",Karachi,385435,True,51069
+FBR-0200,04845-9728991-2,S. Ansari,"H.No 138, St 22, Wapda Town",Multan,754383,True,75432
+FBR-0201,07117-2561176-2,N. Gillani,"H.No 709, St 16, F-7 Markaz",Rawalpindi,357643,True,2523
+FBR-0202,03659-6943949-2,I. Niazi,"H.No 981, St 16, Johar Town",Faisalabad,364766,False,0
+FBR-0203,04687-7785090-2,H. Bhatti,"H.No 415, St 2, DHA Phase 5",Peshawar,600531,False,0
+FBR-0204,04279-3167376-2,N. Tarar,"H.No 573, St 54, Hayatabad Phase 1",Rawalpindi,235353,True,16560
+FBR-0205,05852-6578736-1,H. Kasuri,"H.No 560, St 22, Satellite Town",Lahore,175134,True,31486
+FBR-0206,04225-5487430-2,H. Baig,"H.No 100, St 4, Model Town",Rawalpindi,275972,True,47501
+FBR-0207,01419-7296605-2,H. Bhatti,"H.No 607, St 45, DHA Phase 5",Rawalpindi,179371,True,1226
+FBR-0208,06336-8663014-2,H. Siddiqui,"H.No 52, St 7, Clifton Block 2",Peshawar,3676613,True,490006
+FBR-0209,04740-6125594-1,F. Malik,"H.No 94, St 46, Wapda Town",Multan,473438,True,47229
+FBR-0210,06378-3303058-1,Z. Niazi,"H.No 52, St 43, Johar Town",Rawalpindi,189108,True,11333
+FBR-0211,07748-2686231-2,B. Butt,"H.No 307, St 58, Garden Town",Islamabad,228278,False,0
+FBR-0212,04468-5525929-1,A. Ansari,"H.No 192, St 28, DHA Phase 5",Islamabad,325269,False,0
+FBR-0213,02407-2352527-1,S. Gondal,"H.No 389, St 25, F-7 Markaz",Karachi,700151,True,75920
+FBR-0214,07506-9311162-1,A. Malik,"H.No 10, St 20, Gulberg",Peshawar,305463,False,0
+FBR-0215,03948-5757902-2,N. Siddiqui,"H.No 873, St 32, Cantt",Islamabad,432657,True,23685
+FBR-0216,07841-7626978-2,A. Awan,"H.No 700, St 28, F-7 Markaz",Lahore,981540,True,84065
+FBR-0217,02924-7813102-2,S. Hashmi,"H.No 706, St 4, DHA Phase 5",Faisalabad,891619,False,0
+FBR-0218,01914-9966154-2,N. Afridi,"H.No 845, St 14, F-7 Markaz",Rawalpindi,360137,True,60409
+FBR-0219,03666-5841933-1,N. Mirza,"H.No 462, St 49, Hayatabad Phase 1",Multan,1995296,False,0
+FBR-0220,04170-8802985-2,F. Malik,"H.No 89, St 36, Satellite Town",Peshawar,85527,True,10691
+FBR-0221,05488-4853123-1,R. Awan,"H.No 159, St 18, Satellite Town",Faisalabad,197640,False,0
+FBR-0222,02548-6075395-1,A. Ansari,"H.No 107, St 57, Wapda Town",Peshawar,424531,False,0
+FBR-0223,05526-4142605-1,N. Baig,"H.No 977, St 34, DHA Phase 5",Quetta,218158,True,14123
+FBR-0224,06317-1358318-1,I. Sheikh,"H.No 129, St 51, Johar Town",Quetta,420609,False,0
+FBR-0225,01243-3066235-2,O. Sheikh,"H.No 323, St 51, F-7 Markaz",Quetta,628650,True,74749
+FBR-0226,02674-6453426-2,K. Lodhi,"H.No 980, St 12, Satellite Town",Multan,189566,True,9595
+FBR-0227,07912-6084418-2,A. Rizvi,"H.No 879, St 45, Clifton Block 2",Peshawar,441059,True,61370
+FBR-0228,07590-5070038-1,Z. Tarar,"H.No 566, St 21, Johar Town",Multan,345073,True,19641
+FBR-0229,01670-5180853-1,F. Gillani,"H.No 821, St 30, Model Town",Faisalabad,422932,True,1279
+FBR-0230,07102-5745250-2,S. Siddiqui,"H.No 458, St 35, Model Town",Faisalabad,161786,False,0
+FBR-0231,06229-9235577-1,N. Ansari,"H.No 292, St 31, Cantt",Lahore,313652,False,0
+FBR-0232,05898-2694338-2,H. Butt,"H.No 271, St 25, F-7 Markaz",Quetta,1233919,True,114736
+FBR-0233,02821-2166941-1,A. Bhatti,"H.No 82, St 55, Bahria Town",Rawalpindi,429065,False,0
+FBR-0234,06451-3023227-2,A. Khan,"H.No 73, St 15, Clifton Block 2",Islamabad,597060,True,43226
+FBR-0235,07342-4521171-2,Z. Kasuri,"H.No 631, St 9, Model Town",Multan,145250,True,20834
+FBR-0236,04710-3313029-2,S. Abbasi,"H.No 499, St 41, Model Town",Multan,562819,True,57715
+FBR-0237,06432-2425342-1,A. Ansari,"H.No 773, St 40, Model Town",Islamabad,175576,True,27328
+FBR-0238,02803-8956894-1,F. Shah,"H.No 96, St 28, DHA Phase 5",Karachi,477992,True,29007
+FBR-0239,05262-7105194-2,F. Lodhi,"H.No 419, St 50, F-7 Markaz",Peshawar,1190335,True,138730
+FBR-0240,07802-6103880-1,B. Qureshi,"H.No 152, St 6, Satellite Town",Rawalpindi,1396735,True,211360
+FBR-0241,02285-3777286-2,S. Chaudhry,"H.No 374, St 44, F-7 Markaz",Lahore,329612,True,37565
+FBR-0242,03722-6124763-2,A. Baig,"H.No 873, St 23, F-7 Markaz",Multan,186703,True,25935
+FBR-0243,03167-4539704-2,H. Abbasi,"H.No 512, St 26, Wapda Town",Rawalpindi,383746,False,0
+FBR-0244,02283-1593302-2,A. Abbasi,"H.No 255, St 27, Satellite Town",Rawalpindi,224271,False,0
+FBR-0245,07663-1615675-2,S. Baloch,"H.No 259, St 21, Satellite Town",Karachi,429699,False,0
+FBR-0246,07364-6709938-2,O. Shah,"H.No 11, St 34, Hayatabad Phase 1",Peshawar,394158,False,0
+FBR-0247,06749-5428914-2,R. Mirza,"H.No 95, St 41, Gulberg",Peshawar,198714,True,2861
+FBR-0248,04249-2061446-1,S. Siddiqui,"H.No 432, St 20, Bahria Town",Multan,1041153,True,158954
+FBR-0249,05510-9790632-1,S. Awan,"H.No 764, St 22, Bahria Town",Multan,1655752,True,140331
+FBR-0250,06122-9466346-1,K. Mirza,"H.No 729, St 42, Satellite Town",Karachi,264533,False,0
+FBR-0251,01642-5609384-2,S. Khan,"H.No 833, St 45, Hayatabad Phase 1",Lahore,857496,True,132862
+FBR-0252,01903-2782809-2,Z. Ansari,"H.No 205, St 50, Cantt",Rawalpindi,1375554,True,250846
+FBR-0253,06116-6991041-1,A. Siddiqui,"H.No 751, St 43, Johar Town",Quetta,433465,True,52579
+FBR-0254,02209-2615878-1,B. Leghari,"H.No 635, St 34, Johar Town",Rawalpindi,504861,True,38177
+FBR-0255,02751-2488575-2,N. Rizvi,"H.No 272, St 14, Gulberg",Faisalabad,1315053,True,90882
+FBR-0256,06554-2232969-1,H. Hashmi,"H.No 152, St 5, Cantt",Quetta,203966,False,0
+FBR-0257,07312-8581910-2,R. Shah,"H.No 873, St 8, Bahria Town",Faisalabad,174322,True,23258
+FBR-0258,05748-6455706-2,K. Siddiqui,"H.No 518, St 39, Clifton Block 2",Peshawar,187184,True,2182
+FBR-0259,02977-4713654-1,A. Kasuri,"H.No 668, St 27, Bahria Town",Rawalpindi,215893,True,18520
+FBR-0260,04646-7027375-2,A. Abbasi,"H.No 526, St 57, Satellite Town",Peshawar,600224,True,73441
+FBR-0261,06109-8805654-2,I. Siddiqui,"H.No 453, St 23, DHA Phase 5",Islamabad,184634,False,0
+FBR-0262,02496-8060918-2,A. Rizvi,"H.No 978, St 50, Clifton Block 2",Islamabad,479775,True,80432
+FBR-0263,06339-5438490-1,I. Sheikh,"H.No 558, St 15, DHA Phase 5",Multan,378250,False,0
+FBR-0264,04638-2906718-1,K. Tarar,"H.No 797, St 24, Clifton Block 2",Faisalabad,329411,False,0
+FBR-0265,04825-6029651-2,S. Niazi,"H.No 340, St 44, Satellite Town",Lahore,720903,True,44468
+FBR-0266,03826-9502613-2,F. Sheikh,"H.No 901, St 37, Hayatabad Phase 1",Islamabad,107831,True,13262
+FBR-0267,07245-2198058-1,A. Siddiqui,"H.No 610, St 48, Bahria Town",Islamabad,460464,False,0
+FBR-0268,06814-7019382-1,H. Leghari,"H.No 578, St 10, Cantt",Quetta,366438,True,42793
+FBR-0269,06346-9349470-1,S. Raza,"H.No 654, St 17, Clifton Block 2",Rawalpindi,311499,True,285
+FBR-0270,07907-2696860-1,U. Ansari,"H.No 135, St 39, Cantt",Quetta,601337,True,83862
+FBR-0271,07656-8942330-2,S. Abbasi,"H.No 196, St 19, Wapda Town",Lahore,957434,True,140501
+FBR-0272,03330-5993143-2,Z. Niazi,"H.No 722, St 32, Garden Town",Rawalpindi,273588,True,19380
+FBR-0273,06454-1900876-1,B. Lodhi,"H.No 859, St 5, Johar Town",Multan,464026,True,79569
+FBR-0274,03373-7658817-1,F. Baloch,"H.No 471, St 37, F-7 Markaz",Quetta,782631,True,92308
+FBR-0275,04177-2561871-2,S. Abbasi,"H.No 959, St 57, Garden Town",Peshawar,1128690,True,132140
+FBR-0276,02642-4995789-2,S. Butt,"H.No 996, St 10, Gulberg",Faisalabad,500802,False,0
+FBR-0277,06663-5191831-1,M. Niazi,"H.No 824, St 51, DHA Phase 5",Faisalabad,321388,True,60348
+FBR-0278,03486-1663497-1,J. Malik,"H.No 742, St 43, Cantt",Rawalpindi,2042690,True,382529
+FBR-0279,02490-7022335-2,W. Butt,"H.No 850, St 43, Gulberg",Peshawar,196812,False,0
+FBR-0280,03147-2247353-2,A. Hashmi,"H.No 952, St 55, Model Town",Lahore,725787,True,128569
+FBR-0281,06739-6664316-1,A. Qureshi,"H.No 47, St 42, DHA Phase 5",Lahore,146004,True,27034
+FBR-0282,04604-7353742-2,S. Qureshi,"H.No 849, St 31, DHA Phase 5",Multan,1054064,True,141249
+FBR-0283,06629-6779998-1,M. Gillani,"H.No 444, St 33, Model Town",Islamabad,489938,True,45236
+FBR-0284,02235-7138070-2,S. Qureshi,"H.No 936, St 53, Bahria Town",Islamabad,166349,False,0
+FBR-0285,01426-5380995-1,I. Ansari,"H.No 175, St 57, Satellite Town",Karachi,1854121,True,181183
+FBR-0286,07326-3448176-1,I. Bhatti,"H.No 958, St 38, Hayatabad Phase 1",Peshawar,265091,True,34930
+FBR-0287,02380-7179919-2,A. Gondal,"H.No 946, St 8, Wapda Town",Multan,174417,True,13645
+FBR-0288,01889-1492516-2,Z. Tarar,"H.No 537, St 5, Bahria Town",Multan,755197,False,0
+FBR-0289,05770-6663388-2,S. Hashmi,"H.No 658, St 48, Garden Town",Faisalabad,275966,False,0
+FBR-0290,07149-1770794-1,R. Zafar,"H.No 128, St 60, Gulberg",Faisalabad,192300,True,10068
+FBR-0291,02962-4882808-1,A. Awan,"H.No 224, St 33, Gulberg",Islamabad,564763,True,65235
+FBR-0292,01163-4729376-1,K. Butt,"H.No 382, St 44, F-7 Markaz",Rawalpindi,139766,True,20452
+FBR-0293,01986-7023677-1,M. Raza,"H.No 200, St 53, Model Town",Faisalabad,232182,True,39085
+FBR-0294,03665-7328534-2,W. Shah,"H.No 715, St 16, Johar Town",Quetta,466895,True,2552
+FBR-0295,03841-3522845-2,S. Ansari,"H.No 680, St 10, Cantt",Karachi,2631420,True,349472
+FBR-0296,02464-7298619-2,M. Hashmi,"H.No 600, St 43, Wapda Town",Islamabad,274864,True,21403
+FBR-0297,02229-1715982-2,O. Leghari,"H.No 446, St 13, Wapda Town",Karachi,355718,True,62969
+FBR-0298,06844-5170429-2,H. Awan,"H.No 693, St 42, Wapda Town",Quetta,186205,True,20785
+FBR-0299,03999-2559464-2,M. Raza,"H.No 117, St 26, Model Town",Quetta,217400,True,42770
+FBR-0300,04260-1898516-1,F. Raza,"H.No 998, St 13, Johar Town",Quetta,358138,True,23986
+FBR-0301,03882-7765480-2,F. Tarar,"H.No 53, St 37, F-7 Markaz",Lahore,265319,True,18920
+FBR-0302,05624-7845845-1,M. Niazi,"H.No 363, St 36, DHA Phase 5",Lahore,951119,False,0
+FBR-0303,04982-1709714-2,N. Sheikh,"H.No 944, St 5, Clifton Block 2",Lahore,873374,True,53917
+FBR-0304,05860-3592464-2,R. Awan,"H.No 631, St 27, Clifton Block 2",Karachi,469852,False,0
+FBR-0305,07619-1341153-2,R. Lodhi,"H.No 651, St 25, Gulberg",Faisalabad,465327,True,90302
+FBR-0306,02114-6655803-2,F. Gondal,"H.No 626, St 55, Model Town",Rawalpindi,522488,True,88673
+FBR-0307,07769-8895137-2,N. Raza,"H.No 442, St 9, DHA Phase 5",Lahore,416787,True,42317
+FBR-0308,01995-8387112-1,R. Afridi,"H.No 740, St 10, Gulberg",Faisalabad,155653,False,0
+FBR-0309,03915-1941524-2,A. Malik,"H.No 442, St 10, Satellite Town",Quetta,418783,True,2350
+FBR-0310,06229-3226183-1,Z. Afridi,"H.No 330, St 54, Garden Town",Islamabad,379778,True,73710
+FBR-0311,06315-7989166-1,A. Siddiqui,"H.No 559, St 19, Wapda Town",Faisalabad,321015,True,17751
+FBR-0312,02758-9821696-1,K. Awan,"H.No 801, St 46, F-7 Markaz",Lahore,459391,True,73064
+FBR-0313,05365-2258076-1,B. Bhatti,"H.No 925, St 42, Johar Town",Karachi,1098811,True,132927
+FBR-0314,06294-5204819-1,N. Baig,"H.No 662, St 3, Wapda Town",Karachi,238646,False,0
+FBR-0315,04313-6586214-2,N. Mirza,"H.No 960, St 13, Johar Town",Lahore,110704,True,17779
+FBR-0316,01966-9829762-2,A. Kasuri,"H.No 722, St 43, Satellite Town",Karachi,172238,True,11888
+FBR-0317,02418-1229419-2,S. Gondal,"H.No 862, St 59, Johar Town",Karachi,190297,True,1138
+FBR-0318,03743-9406206-2,S. Lodhi,"H.No 412, St 6, Garden Town",Multan,405246,True,36991
+FBR-0319,06793-7704473-2,I. Bhatti,"H.No 11, St 7, DHA Phase 5",Multan,170458,True,23961
+FBR-0320,05674-6503032-1,W. Khan,"H.No 844, St 30, Wapda Town",Karachi,460257,True,2699
+FBR-0321,03982-5645358-2,Z. Alvi,"H.No 154, St 34, Johar Town",Peshawar,208439,False,0
+FBR-0322,04921-5163555-2,R. Leghari,"H.No 111, St 25, Garden Town",Islamabad,273834,False,0
+FBR-0323,03523-1907009-1,S. Lodhi,"H.No 351, St 27, Johar Town",Islamabad,1767600,False,0
+FBR-0324,01977-7381734-2,S. Gondal,"H.No 306, St 49, Satellite Town",Lahore,194250,True,2439
+FBR-0325,06180-8546170-2,O. Rizvi,"H.No 742, St 54, Hayatabad Phase 1",Karachi,192847,True,23988
+FBR-0326,04377-6144280-2,N. Gondal,"H.No 739, St 13, DHA Phase 5",Rawalpindi,366503,True,974
+FBR-0327,07797-5063384-1,S. Chaudhry,"H.No 20, St 29, Johar Town",Karachi,618753,True,46463
+FBR-0328,02476-8391997-2,W. Baloch,"H.No 515, St 34, F-7 Markaz",Peshawar,594936,False,0
+FBR-0329,03305-5892153-2,I. Khan,"H.No 378, St 38, Clifton Block 2",Rawalpindi,276455,False,0
+FBR-0330,01378-8434202-2,T. Zafar,"H.No 453, St 27, Cantt",Faisalabad,660458,True,80205
+FBR-0331,05605-2525206-1,H. Chaudhry,"H.No 643, St 11, Model Town",Karachi,429194,False,0
+FBR-0332,02618-5449324-1,U. Niazi,"H.No 901, St 16, DHA Phase 5",Quetta,354509,False,0
+FBR-0333,07510-1983738-1,W. Mirza,"H.No 400, St 17, Gulberg",Multan,226100,False,0
+FBR-0334,07743-9289908-2,U. Qureshi,"H.No 947, St 57, Wapda Town",Faisalabad,222394,True,37717
+FBR-0335,01466-4991829-2,A. Chaudhry,"H.No 272, St 4, Model Town",Lahore,350280,False,0
+FBR-0336,02194-6562484-1,M. Leghari,"H.No 52, St 11, Clifton Block 2",Lahore,425619,True,23899
+FBR-0337,02184-1517756-1,M. Hashmi,"H.No 282, St 15, Gulberg",Peshawar,542784,True,104989
+FBR-0338,05390-2323049-2,H. Shah,"H.No 980, St 36, Wapda Town",Rawalpindi,112100,False,0
+FBR-0339,05581-5886520-1,M. Gondal,"H.No 724, St 19, Bahria Town",Rawalpindi,325619,False,0
+FBR-0340,03779-3090865-2,R. Raza,"H.No 419, St 21, Wapda Town",Peshawar,201525,False,0
+FBR-0341,05415-1447065-2,Z. Awan,"H.No 802, St 50, Wapda Town",Peshawar,245611,True,37159
+FBR-0342,05794-8351152-1,W. Leghari,"H.No 627, St 2, Satellite Town",Multan,234068,True,38755
+FBR-0343,05270-7168777-1,N. Afridi,"H.No 916, St 37, DHA Phase 5",Peshawar,1954725,True,388955
+FBR-0344,05153-6614484-1,R. Zafar,"H.No 572, St 44, DHA Phase 5",Quetta,335487,True,17200
+FBR-0345,07478-3484601-2,R. Malik,"H.No 316, St 24, Gulberg",Islamabad,185626,False,0
+FBR-0346,07788-3067274-2,I. Alvi,"H.No 604, St 33, Wapda Town",Faisalabad,208412,True,24361
+FBR-0347,06176-2562037-2,S. Qureshi,"H.No 32, St 28, Garden Town",Faisalabad,1351273,True,106699
+FBR-0348,03205-2343333-2,R. Ansari,"H.No 457, St 39, Bahria Town",Peshawar,542294,True,103456
+FBR-0349,04159-7923579-2,A. Leghari,"H.No 249, St 17, F-7 Markaz",Islamabad,1317644,False,0
+FBR-0350,05337-9978365-1,B. Alvi,"H.No 904, St 54, F-7 Markaz",Islamabad,149313,True,10152
+FBR-0351,01444-6062779-2,S. Bhatti,"H.No 750, St 28, Model Town",Islamabad,154380,True,22919
+FBR-0352,01489-2622631-2,R. Butt,"H.No 271, St 52, Cantt",Quetta,489689,False,0
+FBR-0353,01443-5774152-2,A. Raza,"H.No 872, St 33, Model Town",Faisalabad,1120576,False,0
+FBR-0354,07899-1149283-2,S. Khan,"H.No 178, St 39, Wapda Town",Islamabad,278081,True,52954
+FBR-0355,06956-1348050-2,B. Baig,"H.No 482, St 34, Model Town",Lahore,484904,False,0
+FBR-0356,04595-8792046-1,F. Gillani,"H.No 148, St 21, Cantt",Quetta,485472,True,74681
+FBR-0357,06783-2622400-1,A. Kasuri,"H.No 424, St 49, Hayatabad Phase 1",Quetta,127039,True,11255
+FBR-0358,05392-9240971-1,M. Mirza,"H.No 874, St 5, Model Town",Karachi,702289,True,41686
+FBR-0359,06739-6422534-2,A. Alvi,"H.No 70, St 31, Clifton Block 2",Islamabad,231863,False,0
+FBR-0360,04227-8863447-2,A. Ansari,"H.No 513, St 35, Bahria Town",Multan,288760,False,0
+FBR-0361,02850-6908535-1,N. Gillani,"H.No 560, St 32, Garden Town",Islamabad,252994,False,0
+FBR-0362,03971-3642499-1,R. Ansari,"H.No 230, St 8, Hayatabad Phase 1",Quetta,698800,True,46305
+FBR-0363,03869-5147994-2,W. Gillani,"H.No 245, St 18, Wapda Town",Faisalabad,433446,True,894
+FBR-0364,06621-7705490-2,Z. Shah,"H.No 899, St 17, DHA Phase 5",Lahore,471895,False,0
+FBR-0365,01683-5130808-1,S. Abbasi,"H.No 674, St 38, F-7 Markaz",Karachi,381515,True,423
+FBR-0366,05600-2525747-2,O. Gondal,"H.No 136, St 33, Clifton Block 2",Lahore,139323,True,22170
+FBR-0367,05254-6787592-1,S. Gondal,"H.No 303, St 27, DHA Phase 5",Faisalabad,774207,True,96508
+FBR-0368,07801-8795078-2,A. Baloch,"H.No 65, St 46, Model Town",Islamabad,557285,True,31027
+FBR-0369,07364-2516524-2,N. Qureshi,"H.No 51, St 11, F-7 Markaz",Lahore,530724,True,52793
+FBR-0370,01767-1247595-1,N. Butt,"H.No 417, St 32, Model Town",Rawalpindi,355169,False,0
+FBR-0371,05960-9236745-1,S. Bhatti,"H.No 4, St 28, Satellite Town",Lahore,662451,False,0
+FBR-0372,07263-9359508-2,H. Mirza,"H.No 510, St 2, Bahria Town",Faisalabad,248673,False,0
+FBR-0373,03354-1114590-2,K. Hashmi,"H.No 458, St 49, Johar Town",Multan,232861,True,11758
+FBR-0374,01922-8876742-2,N. Gillani,"H.No 321, St 27, Satellite Town",Rawalpindi,560571,False,0
+FBR-0375,03316-3302417-2,A. Mirza,"H.No 123, St 1, Satellite Town",Peshawar,959128,False,0
+FBR-0376,07777-9058573-1,B. Ansari,"H.No 212, St 11, Gulberg",Karachi,1137467,True,164751
+FBR-0377,03657-7017548-1,H. Zafar,"H.No 195, St 8, Bahria Town",Multan,489253,False,0
+FBR-0378,06392-4934149-2,M. Sheikh,"H.No 915, St 35, Satellite Town",Quetta,430298,True,1392
+FBR-0379,05238-7520395-2,H. Baig,"H.No 973, St 48, Wapda Town",Quetta,192182,True,1187
+FBR-0380,04134-7121355-1,S. Leghari,"H.No 335, St 48, Bahria Town",Karachi,489629,False,0
+FBR-0381,06592-6546608-1,N. Mirza,"H.No 688, St 6, Gulberg",Lahore,636473,False,0
+FBR-0382,03818-2197935-1,O. Zafar,"H.No 474, St 25, Model Town",Rawalpindi,306694,False,0
+FBR-0383,05864-9703982-1,F. Baig,"H.No 401, St 30, Satellite Town",Faisalabad,1024328,True,106416
+FBR-0384,07881-2477088-1,F. Hashmi,"H.No 440, St 26, Wapda Town",Multan,445538,True,71419
+FBR-0385,04525-2044645-1,R. Niazi,"H.No 927, St 50, F-7 Markaz",Multan,223370,False,0
+FBR-0386,01752-1158547-1,N. Hashmi,"H.No 866, St 28, Clifton Block 2",Karachi,211744,False,0
+FBR-0387,05868-5476583-2,Z. Zafar,"H.No 446, St 11, Bahria Town",Karachi,353826,False,0
+FBR-0388,03106-4043480-1,S. Rizvi,"H.No 146, St 48, DHA Phase 5",Multan,1564770,True,203562
+FBR-0389,06537-1162230-1,M. Niazi,"H.No 926, St 10, Garden Town",Karachi,385566,True,67
+FBR-0390,06621-1043092-1,Z. Baig,"H.No 48, St 31, Johar Town",Lahore,215420,True,36226
+FBR-0391,07292-3766286-2,N. Shah,"H.No 230, St 47, Johar Town",Lahore,262013,True,44821
+FBR-0392,05900-9131572-2,N. Hashmi,"H.No 277, St 12, F-7 Markaz",Quetta,449643,True,68216
+FBR-0393,02342-9288312-1,J. Leghari,"H.No 587, St 24, Hayatabad Phase 1",Quetta,263963,True,36137
+FBR-0394,03381-2022699-1,H. Awan,"H.No 508, St 4, Hayatabad Phase 1",Multan,349635,True,24907
+FBR-0395,07382-9718920-2,N. Rizvi,"H.No 639, St 38, Garden Town",Lahore,1241993,True,233125
+FBR-0396,05162-7494562-2,S. Baig,"H.No 903, St 16, Cantt",Faisalabad,166028,True,11552
+FBR-0397,01344-6123426-1,K. Rizvi,"H.No 711, St 10, Satellite Town",Islamabad,312461,True,30027
+FBR-0398,03873-3420404-1,R. Niazi,"H.No 42, St 3, Hayatabad Phase 1",Multan,108130,True,8174
+FBR-0399,06554-6897979-2,B. Qureshi,"H.No 891, St 59, Garden Town",Lahore,613749,False,0
+FBR-0400,06290-9372568-2,Z. Khan,"H.No 794, St 17, Bahria Town",Karachi,819054,True,68051
+FBR-0401,01732-9106820-2,I. Shah,"H.No 545, St 36, Gulberg",Lahore,275348,True,47285
+FBR-0402,07672-4071377-2,F. Tarar,"H.No 364, St 15, Johar Town",Karachi,224295,True,22123
+FBR-0403,06338-1880654-1,F. Baig,"H.No 735, St 31, Satellite Town",Multan,879125,True,62065
+FBR-0404,07946-1915467-1,S. Chaudhry,"H.No 870, St 31, Hayatabad Phase 1",Islamabad,1466129,True,241374
+FBR-0405,06989-9804983-1,H. Khan,"H.No 536, St 45, Hayatabad Phase 1",Quetta,272532,True,18562
+FBR-0406,02701-3419132-2,H. Khan,"H.No 167, St 37, Bahria Town",Karachi,595663,True,91996
+FBR-0407,07792-7588425-2,S. Kasuri,"H.No 648, St 18, Cantt",Islamabad,528353,True,99780
+FBR-0408,02692-2225232-1,A. Tarar,"H.No 718, St 5, Satellite Town",Multan,416036,True,73682
+FBR-0409,03306-1734947-1,I. Malik,"H.No 956, St 20, Satellite Town",Lahore,637080,True,33347
+FBR-0410,05783-6174418-1,S. Hashmi,"H.No 614, St 4, F-7 Markaz",Rawalpindi,727171,True,55928
+FBR-0411,06258-4971793-1,S. Raza,"H.No 26, St 12, F-7 Markaz",Islamabad,196735,True,2431
+FBR-0412,05232-2446455-1,I. Leghari,"H.No 735, St 47, F-7 Markaz",Peshawar,385092,True,65893
+FBR-0413,03610-7912082-2,S. Alvi,"H.No 287, St 25, DHA Phase 5",Lahore,292125,True,23639
+FBR-0414,01505-9422281-2,A. Awan,"H.No 84, St 24, F-7 Markaz",Rawalpindi,316524,True,35388
+FBR-0415,07749-3588336-2,S. Gondal,"H.No 110, St 6, Satellite Town",Quetta,398471,True,22172
+FBR-0416,04627-6501696-1,S. Baloch,"H.No 98, St 12, Wapda Town",Multan,674147,True,129803
+FBR-0417,05874-9363326-2,F. Shah,"H.No 274, St 36, Johar Town",Lahore,478829,True,1233
+FBR-0418,05408-7812810-1,A. Raza,"H.No 216, St 28, Bahria Town",Peshawar,332375,False,0
+FBR-0419,02342-5893511-2,B. Zafar,"H.No 718, St 54, F-7 Markaz",Quetta,284062,True,56241
+FBR-0420,05532-1533224-1,R. Sheikh,"H.No 239, St 33, Johar Town",Karachi,200165,False,0
+FBR-0421,04316-7831185-2,B. Mirza,"H.No 528, St 51, Gulberg",Quetta,442152,False,0
+FBR-0422,03955-7471232-2,S. Gillani,"H.No 908, St 52, Wapda Town",Multan,135486,True,11003
+FBR-0423,05218-7462506-1,B. Raza,"H.No 726, St 28, Gulberg",Peshawar,177823,False,0
+FBR-0424,07803-4784650-1,A. Alvi,"H.No 819, St 55, DHA Phase 5",Faisalabad,468149,True,91422
+FBR-0425,06488-6643798-1,A. Raza,"H.No 187, St 32, Satellite Town",Faisalabad,398728,False,0
+FBR-0426,07184-8121922-1,F. Siddiqui,"H.No 843, St 12, Cantt",Multan,202379,False,0
+FBR-0427,03869-2217071-1,S. Gillani,"H.No 577, St 7, Cantt",Faisalabad,340942,False,0
+FBR-0428,02324-3240912-2,A. Raza,"H.No 766, St 39, Clifton Block 2",Islamabad,202356,True,34556
+FBR-0429,06657-7501626-1,F. Sheikh,"H.No 379, St 12, F-7 Markaz",Quetta,716343,True,115376
+FBR-0430,05721-9548370-1,S. Mirza,"H.No 662, St 4, Bahria Town",Multan,535650,True,89894
+FBR-0431,01690-1899411-1,S. Hashmi,"H.No 972, St 20, Cantt",Islamabad,404311,False,0
+FBR-0432,06277-3799538-2,R. Gondal,"H.No 192, St 21, Model Town",Peshawar,257663,True,30075
+FBR-0433,05720-3301222-2,F. Siddiqui,"H.No 737, St 40, Hayatabad Phase 1",Karachi,1112555,True,180304
+FBR-0434,03667-3135534-1,S. Gondal,"H.No 963, St 25, Wapda Town",Multan,320752,False,0
+FBR-0435,07133-8545256-2,S. Ansari,"H.No 450, St 56, DHA Phase 5",Quetta,453839,True,38833
+FBR-0436,06662-8899184-1,A. Awan,"H.No 773, St 39, Wapda Town",Rawalpindi,345702,True,63507
+FBR-0437,02838-1861596-2,S. Bhatti,"H.No 645, St 47, Hayatabad Phase 1",Islamabad,353033,True,20529
+FBR-0438,01494-7402509-2,B. Raza,"H.No 882, St 1, Hayatabad Phase 1",Peshawar,378518,False,0
+FBR-0439,01469-5222820-1,W. Leghari,"H.No 632, St 13, Cantt",Faisalabad,464939,True,50259
+FBR-0440,01825-9961299-1,A. Ansari,"H.No 998, St 4, Gulberg",Peshawar,221515,False,0
+FBR-0441,01337-9720112-2,Z. Sheikh,"H.No 998, St 48, Clifton Block 2",Quetta,1462226,True,132264
+FBR-0442,02954-1058272-1,K. Tarar,"H.No 690, St 47, Clifton Block 2",Peshawar,408688,True,55295
+FBR-0443,07732-8719145-2,H. Qureshi,"H.No 865, St 7, F-7 Markaz",Karachi,712731,True,85406
+FBR-0444,07847-3376915-2,B. Butt,"H.No 467, St 51, Satellite Town",Peshawar,639360,True,53052
+FBR-0445,04522-1601160-1,A. Butt,"H.No 987, St 40, Cantt",Karachi,424548,True,71827
+FBR-0446,04219-3345069-1,S. Alvi,"H.No 505, St 8, Bahria Town",Lahore,470616,True,2367
+FBR-0447,07728-7655572-2,R. Raza,"H.No 280, St 51, Wapda Town",Lahore,1129686,False,0
+FBR-0448,07146-1162274-1,H. Afridi,"H.No 367, St 58, Satellite Town",Islamabad,413174,True,82366
+FBR-0449,07348-6467463-2,N. Bhatti,"H.No 374, St 8, F-7 Markaz",Peshawar,391093,False,0
+FBR-0450,02522-4420734-2,H. Awan,"H.No 745, St 4, Garden Town",Faisalabad,807762,True,70273
+FBR-0451,06429-8801207-2,S. Raza,"H.No 219, St 33, Wapda Town",Faisalabad,321597,False,0
+FBR-0452,03839-4574477-1,F. Gillani,"H.No 704, St 29, Cantt",Multan,524230,False,0
+FBR-0453,07651-4305700-2,A. Lodhi,"H.No 972, St 43, DHA Phase 5",Multan,450784,True,1711
+FBR-0454,06997-4038955-2,F. Baloch,"H.No 132, St 48, Clifton Block 2",Karachi,429375,True,51781
+FBR-0455,05619-7450545-2,B. Raza,"H.No 931, St 52, Clifton Block 2",Lahore,538960,True,69886
+FBR-0456,03600-8484373-1,A. Baig,"H.No 565, St 23, Cantt",Faisalabad,668708,True,115816
+FBR-0457,05250-8339571-1,Z. Gillani,"H.No 906, St 23, Clifton Block 2",Rawalpindi,144097,True,19276
+FBR-0458,07834-7865417-1,N. Chaudhry,"H.No 201, St 13, Cantt",Peshawar,182467,True,35123
+FBR-0459,07304-3321942-2,S. Qureshi,"H.No 493, St 56, Wapda Town",Lahore,368519,True,54226
+FBR-0460,01249-5294434-1,A. Baig,"H.No 157, St 49, Cantt",Islamabad,226610,True,21692
+FBR-0461,04349-3475836-1,S. Hashmi,"H.No 225, St 12, F-7 Markaz",Karachi,390796,True,2390
+FBR-0462,03139-2818692-2,A. Bhatti,"H.No 806, St 21, Garden Town",Quetta,162799,True,1899
+FBR-0463,03655-1698108-2,R. Baloch,"H.No 105, St 48, F-7 Markaz",Rawalpindi,319537,False,0
+FBR-0464,07738-2993318-1,N. Siddiqui,"H.No 383, St 51, F-7 Markaz",Karachi,695010,True,83154
+FBR-0465,07240-1086930-1,H. Zafar,"H.No 958, St 57, Wapda Town",Multan,1908662,False,0
+FBR-0466,02702-4694634-1,S. Niazi,"H.No 647, St 4, Garden Town",Karachi,324538,False,0
+FBR-0467,05348-9742683-1,B. Tarar,"H.No 143, St 18, Model Town",Multan,710977,True,109994
+FBR-0468,07749-2194801-2,W. Malik,"H.No 123, St 56, Hayatabad Phase 1",Rawalpindi,186017,True,15080
+FBR-0469,07624-2909540-2,Z. Mirza,"H.No 291, St 44, DHA Phase 5",Multan,220701,True,22148
+FBR-0470,01557-1816653-1,H. Raza,"H.No 450, St 15, F-7 Markaz",Lahore,527097,True,98303
+FBR-0471,02996-4367636-1,A. Qureshi,"H.No 468, St 4, Gulberg",Rawalpindi,383567,True,41211
+FBR-0472,03201-6625238-1,H. Khan,"H.No 294, St 59, Gulberg",Islamabad,759841,True,79756
+FBR-0473,06959-1160974-2,R. Shah,"H.No 386, St 55, Wapda Town",Lahore,481517,True,64578
+FBR-0474,06160-9790328-1,A. Niazi,"H.No 50, St 49, Wapda Town",Karachi,805665,True,80759
+FBR-0475,03278-6986539-1,N. Alvi,"H.No 315, St 47, F-7 Markaz",Islamabad,1036530,True,166473
+FBR-0476,02899-8672579-2,R. Ansari,"H.No 117, St 18, Cantt",Karachi,310392,False,0
+FBR-0477,02928-2889899-2,I. Siddiqui,"H.No 470, St 42, Garden Town",Islamabad,269753,True,26454
+FBR-0478,07733-5955645-1,S. Sheikh,"H.No 275, St 10, DHA Phase 5",Karachi,668054,True,75783
+FBR-0479,07564-7689582-2,S. Rizvi,"H.No 438, St 21, Satellite Town",Karachi,178552,False,0
+FBR-0480,03864-6682698-1,W. Leghari,"H.No 145, St 49, DHA Phase 5",Faisalabad,330998,False,0
+FBR-0481,06481-3182975-1,H. Tarar,"H.No 126, St 27, Wapda Town",Quetta,535804,False,0
+FBR-0482,02588-2307594-1,H. Khan,"H.No 697, St 29, Hayatabad Phase 1",Rawalpindi,237124,False,0
+FBR-0483,01712-1668752-2,N. Gillani,"H.No 257, St 2, Cantt",Quetta,386966,False,0
+FBR-0484,02649-6481960-2,O. Leghari,"H.No 716, St 28, Bahria Town",Karachi,1233950,False,0
+FBR-0485,05711-5747930-1,S. Kasuri,"H.No 233, St 24, Bahria Town",Rawalpindi,184407,False,0
+FBR-0486,07439-7235796-2,S. Awan,"H.No 872, St 8, Clifton Block 2",Peshawar,308318,True,33484
+FBR-0487,03145-2930810-1,H. Sheikh,"H.No 112, St 44, Wapda Town",Quetta,388527,False,0
+FBR-0488,06555-2472884-2,M. Qureshi,"H.No 67, St 36, Garden Town",Quetta,313271,True,22616
+FBR-0489,01492-9444584-2,S. Chaudhry,"H.No 844, St 3, DHA Phase 5",Islamabad,598508,True,115401
+FBR-0490,04679-4020853-1,S. Lodhi,"H.No 625, St 56, DHA Phase 5",Islamabad,161896,False,0
+FBR-0491,01643-1814896-2,K. Hashmi,"H.No 800, St 59, Hayatabad Phase 1",Faisalabad,175433,True,12245
+FBR-0492,05562-3030113-1,A. Gillani,"H.No 347, St 2, DHA Phase 5",Rawalpindi,331770,False,0
+FBR-0493,01828-9655523-1,A. Niazi,"H.No 782, St 11, DHA Phase 5",Peshawar,243964,True,19116
+FBR-0494,03329-2151225-1,R. Malik,"H.No 205, St 54, Johar Town",Lahore,161553,True,951
+FBR-0495,04815-9132114-1,K. Ansari,"H.No 624, St 52, Wapda Town",Lahore,422430,False,0
+FBR-0496,01583-1532422-2,R. Malik,"H.No 788, St 9, Model Town",Multan,1131247,True,166188
+FBR-0497,03396-5485272-1,H. Gondal,"H.No 941, St 4, F-7 Markaz",Islamabad,244884,True,37841
+FBR-0498,04215-7953189-1,F. Leghari,"H.No 603, St 38, Cantt",Islamabad,474530,True,45370
+FBR-0499,06207-3698193-2,R. Rizvi,"H.No 508, St 19, Garden Town",Multan,219182,True,1255
